@@ -1,0 +1,61 @@
+{
+ "checked": "2026-12-04",
+ "themes": [
+  {
+   "path": "live-music",
+   "label": "Live music"
+  },
+  {
+   "path": "christmas",
+   "label": "Christmas"
+  },
+  {
+   "path": "talks-tours-workshops",
+   "label": "Talks, tours and workshops"
+  },
+  {
+   "path": "family-kids",
+   "label": "Family and kids"
+  },
+  {
+   "path": "theatre",
+   "label": "Theatre and shows"
+  },
+  {
+   "path": "classical",
+   "label": "Classical and choral"
+  },
+  {
+   "path": "comedy",
+   "label": "Comedy"
+  },
+  {
+   "path": "club-nights",
+   "label": "Club nights"
+  },
+  {
+   "path": "film",
+   "label": "Film"
+  },
+  {
+   "path": "outdoor-wellness",
+   "label": "Outdoor and wellness"
+  },
+  {
+   "path": "free-events",
+   "label": "Free events"
+  },
+  {
+   "path": "food-drink",
+   "label": "Food and drink"
+  },
+  {
+   "path": "markets",
+   "label": "Markets"
+  },
+  {
+   "path": "exhibitions",
+   "label": "Exhibitions"
+  }
+ ]
+}
